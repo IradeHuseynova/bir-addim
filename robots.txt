@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bir-addim.netlify.app/sitemap.xml
